@@ -1,0 +1,8 @@
+{
+  "secret": "ME7G4TKIGBCTQNABNIXQSB2IFRWVSQZNNQYUCXDJNFNRAK2UEIRQ",
+  "token": "283572",
+  "keyUri": "otpauth://totp/PictorNG:Abraham%20Olagunju?secret=ME7G4TKIGBCTQNABNIXQSB2IFRWVSQZNNQYUCXDJNFNRAK2UEIRQ&period=30&digits=6&algorithm=SHA1&issuer=PictorNG",
+  "accountName": "Abraham Olagunju",
+  "issuer": "PictorNG",
+  "isValid": true
+}
